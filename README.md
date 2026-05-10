@@ -46,3 +46,37 @@ Resume → Resume Parser → Rewrite Engine → Reflexion Loop → Export
 * Grounding + tone‑restraint rules
 * Factual consistency checks
 * Deterministic rewriting pipeline
+
+
+# ===========================
+# REQUIRED API KEYS
+# ===========================
+
+# OpenAI API key for LLM calls
+OPENAI_API_KEY=
+
+# LangSmith API key for tracing & debugging
+LANGSMITH_API_KEY=
+
+# Tavily API key for search tool
+TAVILY_API_KEY=
+
+# Pinecone API key for vector storage
+PINECONE_API_KEY=
+
+
+# ===========================
+# OPTIONAL / PROJECT SETTINGS
+# ===========================
+
+# Enable LangSmith tracing
+LANGSMITH_TRACING_V2=true
+
+# LangSmith endpoint (default is fine)
+LANGSMITH_ENDPOINT=https://api.smith.langchain.com
+
+# Project name for LangSmith traces
+LANGSMITH_PROJECT=LangraphCourse
+
+# Pinecone index name
+INDEX_NAME=medium-blogs-embeddings-index
