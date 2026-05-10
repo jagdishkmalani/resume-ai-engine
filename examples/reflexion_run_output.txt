@@ -1,0 +1,78 @@
+==============================
+ REFLEXION CYCLE: None
+ CURRENT FIT SCORE: 64%
+==============================
+
+
+==============================
+ REFLEXION CYCLE: 1
+ CURRENT FIT SCORE: 93%
+==============================
+
+
+==============================
+ REFLEXION CYCLE: 2
+ CURRENT FIT SCORE: 77%
+==============================
+
+
+==============================
+ REFLEXION CYCLE: 3
+ CURRENT FIT SCORE: 76%
+==============================
+
+
+==============================
+ REFLEXION CYCLE: 4
+ CURRENT FIT SCORE: 100%
+==============================
+
+=================== Reflexion method ==============================================
+=================== Print the final state ===============================
+ ================ parsed_resume ================ 
+ ================ ats_score ================ 
+overall_score:
+    100
+skill_match_pct:
+    100
+tool_match_pct:
+    100
+responsibility_match_pct:
+    100
+matched_skills:
+    - Enterprise analytics roadmap definition and execution
+    - Advanced analytical methods including AI and ML
+    - Data integration and governance of first-, second-, and third-party data
+    - SQL
+    - Python
+    - Modern data modeling principles
+    - Visualization and BI tools (Power BI, Tableau)
+    - Development of scalable self-service analytics solutions
+    - Cloud-native data environments (Snowflake, Azure, AWS)
+    - Large-scale data integration
+missing_skills:
+    - []
+matched_tools:
+    - Power BI
+    - Tableau
+    - SQL
+    - Python
+    - Snowflake
+    - Azure
+    - AWS
+missing_tools:
+    - []
+matched_responsibilities:
+    - Define and execute the enterprise analytics roadmap aligned with strategic business priorities
+    - Evaluate and implement advanced analytical methods including AI and ML to improve forecasting, decision-making, and operational outcomes
+    - Integrate and govern first-, second-, and third-party data to enhance customer insights and create competitive advantage
+    - Lead, mentor, and scale a high-performing analytics team fostering curiosity, collaboration, and innovation
+    - Translate business questions into analytical projects and communicate insights to technical and non-technical stakeholders
+    - Develop and maintain an intelligence layer and self-service analytics environment to empower business units
+    - Manage cross-functional projects balancing scope, timelines, and resources to ensure high-quality delivery
+    - Build and maintain trusted relationships with executive leadership, IT, and business partners across global functions
+missing_responsibilities:
+    - []
+notes:
+    The resume fully matches the job description keywords across skills, tools, and responsibilities, demonstrating strong alignment with the role requirements.
+ ================ rewritten_resume ================ 
